@@ -1,0 +1,22 @@
+{
+  "confidence_threshold": 0.35,
+  "working_plane_z_mm": 20.0,
+  "pixel_to_robot_plane": [
+    [0.5, 0.0, 50.0],
+    [0.0, -0.5, 100.0],
+    [0.0, 0.0, 1.0]
+  ],
+  "geometry_mm": {
+    "shoulder_to_elbow": 110.0,
+    "elbow_to_wrist": 90.0,
+    "wrist_to_tcp": 75.5,
+    "shoulder_height": 117.65,
+    "shoulder_offset": 0.0
+  },
+  "detections": [
+    {"class": "square", "confidence": 0.89, "bbox_xyxy_px": [122, 54, 158, 92]},
+    {"class": "cylinder", "confidence": 0.86, "bbox_xyxy_px": [162, 94, 198, 134]},
+    {"class": "cylinder", "confidence": 0.24, "bbox_xyxy_px": [25, 180, 61, 218]},
+    {"class": "triangle", "confidence": 0.81, "bbox_xyxy_px": [222, 140, 258, 180]}
+  ]
+}
